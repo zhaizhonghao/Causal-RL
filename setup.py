@@ -1,0 +1,26 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="causal_rl",
+    version="1.0.0",
+    packages=find_packages(include=["causal_rl", "causal_rl.*"]),
+    install_requires=[
+        "networkx",
+        "scikit-learn",
+        "gymnasium>=0.29.1", 
+        "pygame>=2.5.2", 
+        "multiprocess>=0.70.16",
+        "highway-env>=1.4.0",
+        "numpy>=1.21.0",
+        "matplotlib>=3.5,<3.10",
+        "minigrid",
+        "gymnasium-robotics>=1.2",
+        "mujoco_py",
+        "ananke-causal",
+        "opencv-python",
+        "torchvision",
+        "ale-py",
+        # "pybullet"
+        # "causal_gym>=1.0.0"
+    ],
+)

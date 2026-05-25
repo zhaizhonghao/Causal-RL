@@ -1,0 +1,37 @@
+degradation,degradation_label,noise,method,mean,ci95,seed_std,n_seeds,improvement_pct,p_vs_l1_seed_level
+partial_sat,Partial saturation [1,-1,1],0,L1 degraded,-13.4323,0.0461384,0.0371585,5,0,
+partial_sat,Partial saturation [1,-1,1],0,Q-learning L2-8,-14.3602,3.05193,2.45793,5,-6.90787,0.44794
+partial_sat,Partial saturation [1,-1,1],0,Random do,-11.0462,0.119604,0.0963254,5,17.7643,2.17679e-06
+partial_sat,Partial saturation [1,-1,1],0,UCB-Q L2-27,-11.5454,0.0699799,0.0563598,5,14.048,1.11302e-06
+partial_sat,Partial saturation [1,-1,1],0,UCB-Q L2-8,-12.2328,0.0475746,0.0383152,5,8.93019,2.94377e-06
+partial_sat,Partial saturation [1,-1,1],0,UCB-VI L3-8,-21.4104,0.231516,0.186456,5,-59.3943,1.41907e-07
+partial_sat,Partial saturation [1,-1,1],0.15,L1 degraded,-13.4444,0.0772021,0.0621763,5,0,
+partial_sat,Partial saturation [1,-1,1],0.15,Q-learning L2-8,-15.3783,4.08952,3.29358,5,-14.3849,0.262262
+partial_sat,Partial saturation [1,-1,1],0.15,Random do,-10.952,0.110081,0.0886562,5,18.5386,4.33056e-07
+partial_sat,Partial saturation [1,-1,1],0.15,UCB-Q L2-27,-11.357,0.9356,0.753505,5,15.5261,0.00436046
+partial_sat,Partial saturation [1,-1,1],0.15,UCB-Q L2-8,-11.9358,0.0286575,0.0230799,5,11.2206,1.54372e-06
+partial_sat,Partial saturation [1,-1,1],0.15,UCB-VI L3-8,-20.7414,0.221589,0.178461,5,-54.2757,1.9313e-07
+state_bias,State-dependent bias,0,L1 degraded,-13.4084,0.0724546,0.0583528,5,0,
+state_bias,State-dependent bias,0,Q-learning L2-8,-15.0324,5.82919,4.69466,5,-12.1125,0.483569
+state_bias,State-dependent bias,0,Random do,-11.0437,0.0889028,0.0715997,5,17.636,5.17573e-07
+state_bias,State-dependent bias,0,UCB-Q L2-27,-12.2664,1.45318,1.17035,5,8.5169,0.0854755
+state_bias,State-dependent bias,0,UCB-Q L2-8,-12.2319,0.0342316,0.0275692,5,8.77414,1.44295e-06
+state_bias,State-dependent bias,0,UCB-VI L3-8,-21.31,0.352291,0.283725,5,-58.9308,2.80021e-07
+state_bias,State-dependent bias,0.15,L1 degraded,-13.4335,0.0283947,0.0228683,5,0,
+state_bias,State-dependent bias,0.15,Q-learning L2-8,-15.5285,5.00005,4.02689,5,-15.5957,0.307947
+state_bias,State-dependent bias,0.15,Random do,-10.9748,0.0944348,0.076055,5,18.3029,1.79881e-07
+state_bias,State-dependent bias,0.15,UCB-Q L2-27,-11.6034,0.81762,0.658487,5,13.6234,0.00356125
+state_bias,State-dependent bias,0.15,UCB-Q L2-8,-11.8813,0.205943,0.165861,5,11.5546,3.03646e-05
+state_bias,State-dependent bias,0.15,UCB-VI L3-8,-20.6916,0.193127,0.155538,5,-54.03,3.4509e-08
+stuck_max,Stuck max [1,1,1],0,L1 degraded,-21.5052,0.171437,0.13807,5,0,
+stuck_max,Stuck max [1,1,1],0,Q-learning L2-8,-14.0011,3.83945,3.09218,5,34.8942,0.0059406
+stuck_max,Stuck max [1,1,1],0,Random do,-11.0396,0.117449,0.0945902,5,48.6653,1.29056e-09
+stuck_max,Stuck max [1,1,1],0,UCB-Q L2-27,-12.2567,1.72022,1.38542,5,43.0061,9.04026e-05
+stuck_max,Stuck max [1,1,1],0,UCB-Q L2-8,-12.2512,0.0527632,0.0424939,5,43.0314,3.07626e-09
+stuck_max,Stuck max [1,1,1],0,UCB-VI L3-8,-21.3371,0.264602,0.213103,5,0.78149,0.116323
+stuck_max,Stuck max [1,1,1],0.15,L1 degraded,-20.8364,0.168139,0.135414,5,0,
+stuck_max,Stuck max [1,1,1],0.15,Q-learning L2-8,-13.4553,3.69974,2.97967,5,35.4238,0.00496489
+stuck_max,Stuck max [1,1,1],0.15,Random do,-10.9808,0.140804,0.1134,5,47.2997,4.24103e-09
+stuck_max,Stuck max [1,1,1],0.15,UCB-Q L2-27,-10.8183,0.657285,0.529358,5,48.0799,9.81059e-07
+stuck_max,Stuck max [1,1,1],0.15,UCB-Q L2-8,-11.9492,0.0397085,0.0319801,5,42.652,4.43944e-09
+stuck_max,Stuck max [1,1,1],0.15,UCB-VI L3-8,-20.6802,0.131431,0.105851,5,0.749514,0.0127863

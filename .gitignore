@@ -1,0 +1,41 @@
+# Paper and related work (excluded from source release)
+paper/
+related_work/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+.venv_*/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output files (except keepers)
+examples/indus/outputs/*.json
+examples/indus/outputs/*.pdf
+examples/indus/outputs/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
